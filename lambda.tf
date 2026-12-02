@@ -29,6 +29,7 @@ resource "aws_lambda_function" "check_web" {
         "https://hs.kierangee.au/health"          = "open"
         "https://hs.kierangee.au/admin/"          = "open"
         "https://kierangee.au/"                   = "open"
+        "https://fj.kierangee.au/"                = "blocked"
         "https://homeassistant.kierangee.au/"     = "blocked"
         "https://jf.kierangee.au/"                = "blocked"
         "https://jsee.kierangee.au/"              = "blocked"
